@@ -1,0 +1,33 @@
+# Node modules
+node_modules
+npm-debug.log
+
+# Git
+.git
+.gitignore
+
+# Environment files (這些會在 Railway 上設置)
+.env
+.env.local
+.env.*.local
+
+# Data files (會使用 volume 掛載)
+data/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+README.md
+.md
+
+# Docker
+Dockerfile
+.dockerignore
